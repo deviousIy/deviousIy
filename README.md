@@ -1,6 +1,9 @@
 <div align="center">
-  
-<img width="120" alt="IMG_8911" src="https://github.com/user-attachments/assets/712d418a-5fe3-436a-83d4-9705e5dec8c2" />
+
+<sub>[straw](https://regardless.straw.page)
+‎ ‎
+###
+<img width="248" alt="Untitled309_20261209021239" src="https://github.com/user-attachments/assets/ea2912e1-1ddb-476d-9063-be6f1cf53db9" />
 
 ###
-<sub>[新book](https://gif.atabook.org)
+<sub> art by me
