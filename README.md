@@ -1,9 +1,9 @@
 <div align="center">
 
-<sub>[straw](https://regardless.straw.page)
-‎ ‎
-###
-<img width="248" alt="Untitled309_20261209021239" src="https://github.com/user-attachments/assets/ea2912e1-1ddb-476d-9063-be6f1cf53db9" />
+<sub>[atabook](https://okay.atabook.org) ﹒ [prns.cc](https://pronouns.cc/@important)
+
+‎ 
+<img width="300" alt="Untitled320_20261219224331" src="https://github.com/user-attachments/assets/eab3e413-d0f0-45fb-915d-9b645db5259b" />
 
 ###
-<sub> art by me
+<sub> art by me ♡⃛
